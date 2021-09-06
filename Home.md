@@ -28,4 +28,4 @@ I have designed cube shaped color grid using flexlayout design and the code is a
 ![grid code 3](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/051B1E87-CC74-45C5-8D95-AFFCA087E50C.jpeg)
 
 The design looks as fallows in the browser
-https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/7018C36E-7B7A-4B16-B35B-BAF2EB76C3EE_1_105_c.jpeg
+![output](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/7018C36E-7B7A-4B16-B35B-BAF2EB76C3EE_1_105_c.jpeg)
