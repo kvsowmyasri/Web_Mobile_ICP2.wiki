@@ -13,3 +13,5 @@ The output in the browser looks like
 I have dowloaded the source code and added notification icon and my profile image at the top right corner.
 I have added clickable rencently viwed tabs below search bar of google.Whenever we click on each image it opens the ofiicial websites in new tab.The code is as fallows
 ![Google Code1](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/FED6B393-5F49-4E1D-A3DA-82F40B8F9B30.jpeg)
+
+![Google Code2](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/3A636407-0822-4C52-A364-10EDFE4EE00C.jpeg)
