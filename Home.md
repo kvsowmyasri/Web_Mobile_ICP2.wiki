@@ -1,6 +1,6 @@
 Welcome to the Web_Mobile_ICP2 wiki!
 
-I have used multiple tags to design this webpage such as h1,img,a,vedio,div,span including multiple inline and block elements.The code is as fallows
+I have used multiple tags to design this webpage such as h1,img,a,vedio,div,span including multiple inline and block elements.when we click on the welcome image it is redirected to new webpage.The vedio has play and pause options.It autoplay whenever the website is reloaded.The code is as fallows
 ![index](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/9D3CD9CD-1313-4298-BF54-A8C018BFE369.jpeg)
 
 ![index2](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/667FEBFE-14E1-4087-AA21-E831D84485F3.jpeg)
@@ -9,3 +9,7 @@ The output in the browser looks like
 ![indexop_1](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/BCF0021D-CE71-49B4-B3ED-50664E71E4A6_1_105_c.jpeg)
 
 ![indexoutput2](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/A080D351-C184-4737-8C78-5F4E203FED3F_1_105_c.jpeg)
+
+I have dowloaded the source code and added notification icon and my profile image at the top right corner.
+I have added clickable rencently viwed tabs below search bar of google.Whenever we click on each image it opens the ofiicial websites in new tab.The code is as fallows
+![Google Code1](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/FED6B393-5F49-4E1D-A3DA-82F40B8F9B30.jpeg)
