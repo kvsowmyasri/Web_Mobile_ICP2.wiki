@@ -26,3 +26,6 @@ I have designed cube shaped color grid using flexlayout design and the code is a
 ![grid code1](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/D42BA4EA-6F10-45B5-A6C0-1DB59D610459_1_105_c.jpeg)
 ![grid code 2](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/4DD3A331-4DF2-47CF-B97E-F7ABD78078CB_1_105_c.jpeg)
 ![grid code 3](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/051B1E87-CC74-45C5-8D95-AFFCA087E50C.jpeg)
+
+The design looks as fallows in the browser
+https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/7018C36E-7B7A-4B16-B35B-BAF2EB76C3EE_1_105_c.jpeg
