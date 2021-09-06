@@ -15,3 +15,6 @@ I have added clickable rencently viwed tabs below search bar of google.Whenever 
 ![Google Code1](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/FED6B393-5F49-4E1D-A3DA-82F40B8F9B30.jpeg)
 
 ![Google Code2](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/3A636407-0822-4C52-A364-10EDFE4EE00C.jpeg)
+
+![Google Code3](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/E5827596-77AD-4A4A-810E-2842F79DE79F.jpeg)
+![Google Code4](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/D669513B-CF67-4620-A324-453E31F0C456.jpeg)
