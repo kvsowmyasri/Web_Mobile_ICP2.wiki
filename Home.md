@@ -18,3 +18,6 @@ I have added clickable rencently viwed tabs below search bar of google.Whenever 
 
 ![Google Code3](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/E5827596-77AD-4A4A-810E-2842F79DE79F.jpeg)
 ![Google Code4](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/D669513B-CF67-4620-A324-453E31F0C456.jpeg)
+
+The output is as fallows
+![Google output](https://github.com/kvsowmyasri/Web_Mobile_ICP2/blob/main/WikiPageImages/2F3AEF73-9930-4D34-B7B9-41343D7A4B34_1_105_c.jpeg)
